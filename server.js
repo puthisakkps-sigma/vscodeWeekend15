@@ -3,6 +3,9 @@ const express = require('express');
 const { addTask, completeTask, getTasks } = require('./task');
 const app = express();
 app.use(express.json());
+app.get('/', (req, res) => {
+    res.send('Task API is running!');
+});
 app.get('/api/tasks', (req, res) => {
     res.json(getTasks());
 });
