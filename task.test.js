@@ -1,4 +1,4 @@
-const { addTask, completeTask, getTasks } = require('./tasks');
+const { addTask, completeTask, getTasks } = require('./task');
 describe('Task logic', () => {
     test('adds a task', () => {
         const task = addTask('Buy milk');

@@ -1,6 +1,6 @@
 require('dotenv').config();
 const express = require('express');
-const { addTask, completeTask, getTasks } = require('./tasks');
+const { addTask, completeTask, getTasks } = require('./task');
 const app = express();
 app.use(express.json());
 app.get('/api/tasks', (req, res) => {
